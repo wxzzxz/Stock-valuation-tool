@@ -1,0 +1,16 @@
+# 股票估值分析工具 - 依赖清单
+# 安装：conda activate stock && pip install -r requirements.txt
+
+# --- 核心 ---
+streamlit>=1.30          # UI
+pandas>=2.0              # 数据处理
+plotly>=5.18            # 绘图（分位图、财务图）
+pyarrow>=14.0           # Parquet 缓存读写
+
+# --- 数据源 ---
+baostock>=0.8.8         # 主数据源：行情/财务/估值快照/分红/行业
+akshare>=1.12           # 财报三表科目明细（新浪系）
+requests>=2.31          # 腾讯 HTTP 实时估值
+
+# --- 测试 ---
+pytest>=8.0             # 单元测试（关键公式必测）
